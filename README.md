@@ -58,7 +58,7 @@ cd sensai
 npm install
 ```
 
-### 2. Configure Environment Variables
+### 3. Configure Environment Variables
 ```bash
 DATABASE_URL=your_neon_database_url
 CLERK_API_KEY=your_clerk_api_key
@@ -67,13 +67,13 @@ INNGEST_SECRET=your_inngest_secret
 GEMINI_API_KEY=your_gemini_api_key
 ```
 
-### 2. Prisma Setup
+### 4. Prisma Setup
 ```bash
 npx prisma generate
 npx prisma migrate deploy
 ```
 
-### 2. Run the development server
+### 5. Run the development server
 ```bash
 npm run dev
 ```
